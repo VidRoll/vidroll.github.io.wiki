@@ -1,5 +1,3 @@
-Welcome to the VidRoll Wiki!
-
 #Repos
 1. [platform](https://github.com/VidRoll/vidroll-platform) : front-end mobile browser player coupled with transcoding infrastructure
 2. [api](https://github.com/VidRoll/api) : third party access
